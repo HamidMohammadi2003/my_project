@@ -1,5 +1,8 @@
 let title = document.querySelector('h1');
-title.addEventListener('click', () => {
+let box = document.querySelector('.box')
+box.addEventListener('click', () => {
     title.style.color = 'black';
-    body.style.backgroundColor = 'white';
+    title.style.fontWeight = '900'
+    box.style.backgroundColor = 'white';
+
 })
